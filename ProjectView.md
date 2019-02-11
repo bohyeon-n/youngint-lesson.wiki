@@ -67,26 +67,26 @@ patterns와 patternDriection을 prop으로 받아 패턴을 렌더합니다.
 | patterns         | PatternModel[] |
 | patternDirection |     string     |
 
-Pattern 컴포넌트의 prop인 patterns는 `PatternModel`타입의 요소가 들어있는 배열입니다.
-patternDirection은 PatternModel들의 배치 방향을 설정하는 값입니다. `horizontal` 혹은 `vertical`로 설정되어 있습니다. 이 값을 사용하여 스타일링을 할 수 있습니다.
+- Pattern 컴포넌트의 prop인 patterns는 `PatternModel`타입의 요소가 들어있는 배열입니다.
+- patternDirection은 PatternModel들의 배치 방향을 설정하는 값입니다. `horizontal` 혹은 `vertical`로 설정되어 있습니다. 이 값을 사용하여 스타일링을 할 수 있습니다.
 
-- patterns 예)
+  - patterns 예)
 
-  `[PatternModel, PatternModel, PatternModel...]`
+    `[PatternModel, PatternModel, PatternModel...]`
 
-`PatternModel`은 pattern 속성을 가지고 있는 인스턴스입니다. (PatternModel 클래스는 /PatternModel/PatternViewModel을 참고해주세요.)
+    `PatternModel`은 pattern 속성을 가지고 있는 인스턴스입니다. (PatternModel 클래스는 /PatternModel/PatternViewModel을 참고해주세요.)
 
-- `PatternModel`예)
+  - `PatternModel`예)
 
-  `[PatternModel{pattern:Array(n)},{pattern: Array(n)}]`
+    `[PatternModel{pattern:Array(n)},{pattern: Array(n)}]`
 
-pattern은 한 섹션에 들어가는 pattern의 문자열입니다.
+    pattern은 한 섹션에 들어가는 pattern의 문자열입니다.
 
-- `pattern` 예)
+  - `pattern` 예)
 
-  `["*","**","***"]`
+    `["*","**","***"]`
 
-다음 예시는 patterns 값에 따른 출력 결과입니다.
+다음은 patterns 값에 따른 출력 결과입니다.
 
 patterns Prop: `[PatternModel{pattern: ["* ", "** ", "***"]}]`
 
