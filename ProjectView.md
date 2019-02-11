@@ -1,5 +1,3 @@
-# Project view
-
 패턴의 전체적인 모양을 `pattern`, 패턴 요소의 모양을 `shape` 가로 혹은 세로줄의 개수를 `number`로 정의하였습니다.
 
 예)
