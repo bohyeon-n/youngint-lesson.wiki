@@ -27,7 +27,11 @@ patternNames라는 배열을 prop으로 받아 패턴 리스트를 렌더합니�
 | ------------ | :------: |
 | PatternNames | string[] |
 
+---
+
 ### Form
+
+Form컴포넌트의 input 값은 제어된 값으로 prop으로 주어지는 onChange 메서드로 관리됩니다.
 
 | Props        |   Type   |
 | ------------ | :------: |
@@ -41,13 +45,22 @@ patternNames라는 배열을 prop으로 받아 패턴 리스트를 렌더합니�
 | max[option]  |  string  |
 | type[option] |  string  |
 
+---
+
 ### Message
 
-| Props   |  Type  |
-| ------- | :----: |
-| message | string |
+Message에 들어갈 문구인 message와 아이콘의 표시 여부인 alert prop을 받습니다.
+
+| Props   |  Type   |
+| ------- | :-----: |
+| message | string  |
+| alert   | boolean |
+
+---
 
 ### Pattern
+
+patterns와 patternDriection을 prop으로 받아 패턴을 렌더합니다.
 
 | Props            |      Type      |
 | ---------------- | :------------: |
@@ -55,6 +68,7 @@ patternNames라는 배열을 prop으로 받아 패턴 리스트를 렌더합니�
 | patternDirection |     string     |
 
 Pattern 컴포넌트의 prop인 patterns는 `PatternModel`타입의 요소가 들어있는 배열입니다.
+patternDirection은 PatternModel들의 배치 방향을 설정하는 값입니다. `horizontal` 혹은 `vertical`로 설정되어 있습니다. 이 값을 사용하여 스타일링을 할 수 있습니다.
 
 - patterns 예)
 
