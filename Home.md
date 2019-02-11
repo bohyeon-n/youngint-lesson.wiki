@@ -7,12 +7,12 @@ youngint-lesson은 패턴, 모양 숫자를 입력하여 원하는 패턴을 출
 예)
 `pattern: triangle, number: 5, shape:👿`
 
-![변수 정의](/images/variable.png)
+![변수 정의](https://github.com/bohyeon-n/youngint-lesson/wiki/images/variable.png)
 
 ## 프로젝트 View구조
 
-![Mainpage/form](/images/lesson-component.png)
-![MainPage/pattern component](/images/pattern.png)
+![Mainpage/form](https://github.com/bohyeon-n/youngint-lesson/wiki/images/lesson-component.png)
+![MainPage/pattern component](https://github.com/bohyeon-n/youngint-lesson/wiki/images/pattern.png)
 
 - MainPage
   - List
