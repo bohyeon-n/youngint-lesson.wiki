@@ -40,7 +40,7 @@ export default Patterns;
 - 직접 인스턴스화하기
 
 패턴 인스턴스를 직접 생성할 수도 있습니다.
-인스턴스 메서드 `draw()`는 `patternModel`의 집합인 `PatternSetModel`을 반환합니다.
+인스턴스 메서드 `draw()`는 `patternModel`의 집합인 `PatternSetModel` 인스턴스의 `patterns`속성을 반환합니다.
 
 ```ts
 import { TriangleShapePattern } from "/src/modules/TriangleShapePattern";
